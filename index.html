@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bucks County Care at Home | Trusted Local Home Care Matching</title>
+<meta name="description" content="Free matching service connecting Bucks County, PA families with vetted, local home care agencies. Skilled nursing, personal care, companion care, and specialized care from Doylestown to Levittown.">
+<meta property="og:title" content="Bucks County Care at Home | Your Neighbors in Home Care">
+<meta property="og:description" content="We connect Bucks County families with vetted, local home care agencies who know our community. Free, no obligation matching.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buckscountycareathome.com">
+<meta property="og:image" content="https://buckscountycareathome.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://buckscountycareathome.com">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 88 C25 65 5 50 5 30 A25 25 0 0 1 50 20 A25 25 0 0 1 95 30 C95 50 75 65 50 88Z' fill='%232D5F3E'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#2D5F3E">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Bucks County Care at Home",
+  "description": "Free local matching service connecting Bucks County, PA families with vetted home care agencies.",
+  "url": "https://buckscountycareathome.com",
+  "email": "info@buckscountycareathome.com",
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Bucks County",
+    "containedInPlace": {
+      "@type": "State",
+      "name": "Pennsylvania"
+    }
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "40.3388",
+    "longitude": "-75.1073"
+  },
+  "serviceType": ["Home Health Care Matching", "Personal Care Referral", "Skilled Nursing Referral", "Companion Care Referral"]
+}
+</script>
+
+<style>
+/* ========== RESET & TOKENS ========== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --forest:      #2D5F3E;
+  --forest-deep: #1B3D27;
+  --forest-mid:  #3A7A50;
+  --forest-light:#e8f2ec;
+  --forest-pale: #f3f8f5;
+  --amber:       #D4A84B;
+  --amber-light: #faf3e0;
+  --amber-dark:  #b8922e;
+  --offwhite:    #FAFAF5;
+  --charcoal:    #1E1E1E;
+  --charcoal-mid:#3a3a3a;
+  --slate:       #5a5a5a;
+  --slate-light: #8a8a8a;
+  --border:      #e4e2da;
+  --border-light:#eeece6;
+  --white:       #ffffff;
+  --green:       #16a34a;
+  --green-light: #dcfce7;
+  --red:         #dc2626;
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.05);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.07);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.10);
+  --shadow-xl:   0 20px 60px rgba(0,0,0,0.13);
+  --radius:      14px;
+  --radius-sm:   10px;
+  --radius-xs:   6px;
+  --max-w:       1120px;
+  --max-w-narrow:840px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  color: var(--charcoal);
+  line-height: 1.7;
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--forest-mid); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--forest); }
+
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+.container-narrow { max-width: var(--max-w-narrow); margin: 0 auto; padding: 0 24px; }
+
+h1, h2, h3, h4, h5 { line-height: 1.2; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+
+/* ========== HEADER ========== */
+.header {
+  background: rgba(250,250,245,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header .container { display: flex; justify-content: space-between; align-items: center; }
+.logo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--charcoal);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: -0.01em;
+}
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--forest);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo .brand-accent { color: var(--forest); }
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav a { color: var(--slate); font-weight: 500; font-size: 0.92rem; }
+.nav a:hover { color: var(--forest); }
+.btn-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--forest);
+  color: var(--white) !important;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+.btn-nav:hover { background: var(--forest-deep); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(45,95,62,0.3); }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+
+/* ========== HERO ========== */
+.hero {
+  position: relative;
+  padding: 80px 0 100px;
+  overflow: hidden;
+  background: linear-gradient(160deg, var(--forest-deep) 0%, var(--forest) 50%, var(--forest-mid) 100%);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 15% 85%, rgba(212,168,75,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 15%, rgba(58,122,80,0.15) 0%, transparent 50%);
+}
+/* Subtle leaf pattern overlay */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 C20 15 10 25 15 40 C20 50 30 55 30 55 C30 55 40 50 45 40 C50 25 40 15 30 5Z' fill='white' fill-opacity='0.5'/%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 60px;
+  align-items: start;
+}
+.hero-content { padding-top: 20px; }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(212,168,75,0.15);
+  border: 1px solid rgba(212,168,75,0.3);
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--amber);
+  margin-bottom: 24px;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--amber);
+}
+.hero-sub {
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.82);
+  margin-bottom: 28px;
+  max-width: 520px;
+  line-height: 1.7;
+}
+.hero-trust {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+}
+.hero-trust-item svg { flex-shrink: 0; }
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-hero-primary { background: var(--amber); color: var(--charcoal); }
+.btn-hero-primary:hover { background: #e0b85c; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,168,75,0.35); color: var(--charcoal); }
+.btn-hero-secondary { background: rgba(255,255,255,0.1); color: var(--white); border: 2px solid rgba(255,255,255,0.25); }
+.btn-hero-secondary:hover { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.4); color: var(--white); }
+
+/* ========== HERO FORM ========== */
+.hero-form {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-xl);
+  border-top: 4px solid var(--amber);
+}
+.hero-form h2 {
+  font-size: 1.3rem;
+  color: var(--charcoal);
+  margin-bottom: 4px;
+  font-weight: 800;
+}
+.form-sub { font-size: 0.88rem; color: var(--slate-light); margin-bottom: 20px; }
+.lead-form { display: flex; flex-direction: column; gap: 16px; }
+.fg { display: flex; flex-direction: column; gap: 5px; }
+.fg label { font-size: 0.82rem; font-weight: 600; color: var(--charcoal); }
+.fg input, .fg select, .fg textarea {
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xs);
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: var(--charcoal);
+  background: var(--offwhite);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  appearance: none;
+}
+.fg select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235a5a5a' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+}
+.fg input::placeholder, .fg textarea::placeholder { color: #999; }
+.fg input:focus, .fg select:focus, .fg textarea:focus { outline: none; border-color: var(--forest-mid); box-shadow: 0 0 0 3px rgba(45,95,62,0.12); background: var(--white); }
+.fg input.invalid, .fg select.invalid { border-color: var(--red); box-shadow: 0 0 0 3px rgba(220,38,38,0.1); }
+.field-error { font-size: 0.76rem; color: var(--red); display: none; }
+.field-error.visible { display: block; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.checkbox-group { display: flex; flex-wrap: wrap; gap: 10px; }
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--slate);
+  cursor: pointer;
+  padding: 8px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xs);
+  transition: all 0.2s;
+  background: var(--offwhite);
+}
+.checkbox-group label:hover { border-color: var(--forest-mid); background: var(--forest-pale); }
+.checkbox-group input:checked + span { color: var(--forest); font-weight: 600; }
+.checkbox-group label:has(input:checked) { border-color: var(--forest-mid); background: var(--forest-pale); }
+.checkbox-group input { width: 16px; height: 16px; accent-color: var(--forest); cursor: pointer; }
+.radio-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--slate);
+  cursor: pointer;
+  padding: 8px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-xs);
+  transition: all 0.2s;
+  background: var(--offwhite);
+}
+.radio-group label:hover { border-color: var(--forest-mid); background: var(--forest-pale); }
+.radio-group label:has(input:checked) { border-color: var(--forest-mid); background: var(--forest-pale); }
+.radio-group input { width: 16px; height: 16px; accent-color: var(--forest); cursor: pointer; }
+.form-submit {
+  background: var(--forest);
+  color: var(--white);
+  padding: 15px;
+  border: none;
+  border-radius: var(--radius-xs);
+  font-size: 1.02rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+.form-submit:hover { background: var(--forest-deep); box-shadow: 0 6px 20px rgba(45,95,62,0.3); transform: translateY(-1px); }
+.form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.form-privacy { font-size: 0.73rem; color: var(--slate-light); line-height: 1.5; margin-top: 6px; text-align: center; }
+.form-success { display: none; text-align: center; padding: 40px 16px; }
+.form-success.visible { display: block; }
+.form-success .success-icon {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--green-light); display: flex; align-items: center;
+  justify-content: center; margin: 0 auto 16px;
+}
+.form-success h3 { font-size: 1.3rem; color: var(--forest); margin-bottom: 10px; }
+.form-success p { color: var(--slate); font-size: 0.95rem; }
+.form-section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--forest-mid);
+  margin-bottom: -4px;
+  margin-top: 4px;
+}
+.form-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 0;
+}
+
+/* ========== COMMUNITY AREAS ========== */
+.community {
+  padding: 70px 0;
+  background: var(--offwhite);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+.community .section-head { text-align: center; margin-bottom: 40px; }
+.community-map {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 800px;
+  margin: 0 auto 28px;
+}
+.community-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  transition: all 0.2s;
+}
+.community-tag:hover {
+  border-color: var(--forest-mid);
+  background: var(--forest-pale);
+  color: var(--forest);
+}
+.community-tag svg { color: var(--forest-mid); }
+.community-tagline {
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--slate);
+  font-style: italic;
+  margin-top: 24px;
+  line-height: 1.6;
+}
+
+/* ========== HOW IT WORKS ========== */
+.how-it-works { padding: 80px 0; background: var(--white); }
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--forest-mid);
+  margin-bottom: 12px;
+}
+.section-label::before { content: ''; width: 28px; height: 2px; background: var(--amber); border-radius: 2px; }
+.section-title {
+  font-size: 2.1rem;
+  color: var(--charcoal);
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-weight: 800;
+}
+.section-desc { font-size: 1.05rem; color: var(--slate); max-width: 600px; line-height: 1.7; }
+.section-head { text-align: center; margin-bottom: 56px; }
+.section-head .section-desc { margin: 0 auto; }
+
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; position: relative; }
+.step-card { text-align: center; padding: 36px 28px; background: var(--offwhite); border-radius: var(--radius); border: 1px solid var(--border-light); transition: all 0.3s; }
+.step-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: transparent; }
+.step-num {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--forest-pale); border: 2px solid var(--forest);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 1.2rem; font-weight: 800; color: var(--forest);
+  transition: all 0.3s;
+}
+.step-card:hover .step-num { background: var(--forest); color: var(--white); }
+.step-card h3 { font-size: 1.1rem; color: var(--charcoal); margin-bottom: 10px; font-weight: 700; }
+.step-card p { font-size: 0.92rem; color: var(--slate); line-height: 1.65; }
+
+/* ========== CARE TYPES ========== */
+.care-types { padding: 90px 0; background: var(--offwhite); border-top: 1px solid var(--border-light); }
+.care-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 48px; }
+.care-card {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  transition: all 0.3s;
+  background: var(--white);
+}
+.care-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: transparent; }
+.care-card-header {
+  padding: 28px 24px 20px;
+  position: relative;
+}
+.care-card-icon {
+  width: 52px; height: 52px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 16px;
+  transition: all 0.3s;
+}
+.care-card:hover .care-card-icon { transform: scale(1.05); }
+.care-card h3 { font-size: 1.12rem; font-weight: 700; color: var(--charcoal); margin-bottom: 10px; }
+.care-card-body { padding: 0 24px 24px; }
+.care-card ul { list-style: none; margin-bottom: 16px; }
+.care-card li {
+  font-size: 0.88rem;
+  color: var(--slate);
+  padding: 5px 0;
+  padding-left: 22px;
+  position: relative;
+  line-height: 1.55;
+}
+.care-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+.care-card .cost-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--amber-light);
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--amber-dark);
+}
+
+/* ========== COST GUIDE ========== */
+.cost-guide { padding: 90px 0; background: var(--white); }
+.cost-table-wrap {
+  overflow-x: auto;
+  margin-top: 36px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.cost-table thead { background: var(--forest); color: var(--white); }
+.cost-table th {
+  text-align: left;
+  padding: 16px 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
+.cost-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--slate);
+}
+.cost-table tbody tr:last-child td { border-bottom: none; }
+.cost-table tbody tr:hover { background: var(--forest-pale); }
+.cost-table td:first-child { font-weight: 600; color: var(--charcoal); }
+.cost-note {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: var(--amber-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: #78600e;
+  line-height: 1.6;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.cost-note svg { flex-shrink: 0; margin-top: 2px; }
+
+/* ========== LOCAL TIPS / RESOURCES ========== */
+.tips { padding: 90px 0; background: var(--offwhite); border-top: 1px solid var(--border-light); }
+.tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 48px; }
+.tips-col h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tips-col h3 .tip-icon {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.tips-col ol {
+  list-style: none;
+  counter-reset: tip;
+}
+.tips-col li {
+  counter-increment: tip;
+  padding: 14px 16px;
+  padding-left: 48px;
+  position: relative;
+  font-size: 0.92rem;
+  color: var(--slate);
+  line-height: 1.65;
+  border-radius: var(--radius-xs);
+  margin-bottom: 6px;
+  transition: background 0.2s;
+}
+.tips-col li:hover { background: var(--forest-pale); }
+.tips-col li::before {
+  content: counter(tip);
+  position: absolute;
+  left: 12px;
+  top: 14px;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--forest-pale);
+  color: var(--forest);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tips-col li strong { color: var(--charcoal); font-weight: 600; }
+
+/* ========== LOCAL RESOURCES ========== */
+.resources { padding: 90px 0; background: var(--white); }
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 720px;
+  margin: 36px auto 0;
+}
+.resource-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--offwhite);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  text-decoration: none;
+  color: var(--charcoal);
+}
+.resource-card:hover { border-color: var(--forest-mid); box-shadow: var(--shadow-md); transform: translateY(-2px); color: var(--charcoal); }
+.resource-icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.resource-card h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+.resource-card p { font-size: 0.82rem; color: var(--slate); }
+
+/* ========== CHECKLIST ========== */
+.checklist { padding: 90px 0; background: var(--offwhite); border-top: 1px solid var(--border-light); }
+.checklist-card {
+  max-width: 720px;
+  margin: 36px auto 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--border-light);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-sm);
+}
+.checklist-card ul { list-style: none; }
+.checklist-card li {
+  padding: 12px 0;
+  padding-left: 36px;
+  position: relative;
+  font-size: 0.95rem;
+  color: var(--slate);
+  line-height: 1.6;
+  border-bottom: 1px solid var(--border-light);
+}
+.checklist-card li:last-child { border-bottom: none; }
+.checklist-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16px;
+  width: 20px; height: 20px;
+  border: 2px solid var(--forest);
+  border-radius: 4px;
+}
+.checklist-card li::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 20px;
+  width: 10px; height: 6px;
+  border-left: 2px solid var(--forest);
+  border-bottom: 2px solid var(--forest);
+  transform: rotate(-45deg);
+}
+
+/* ========== LEAD FORM (FULL) ========== */
+.lead-section { padding: 90px 0; background: var(--white); }
+.lead-section-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 2px solid var(--forest);
+  padding: 40px 36px;
+  box-shadow: var(--shadow-lg);
+}
+.lead-section-inner h2 {
+  font-size: 1.6rem;
+  color: var(--charcoal);
+  margin-bottom: 6px;
+  text-align: center;
+  font-weight: 800;
+}
+.lead-section-inner .form-sub {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* ========== BOTTOM CTA ========== */
+.cta-section {
+  padding: 80px 0;
+  background: linear-gradient(160deg, var(--forest-deep) 0%, var(--forest) 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 C20 15 10 25 15 40 C20 50 30 55 30 55 C30 55 40 50 45 40 C50 25 40 15 30 5Z' fill='white' fill-opacity='0.5'/%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+.cta-section .container { position: relative; z-index: 1; }
+.cta-section h2 {
+  font-size: 2.1rem;
+  color: var(--white);
+  margin-bottom: 16px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+.cta-section p { font-size: 1.05rem; color: rgba(255,255,255,0.8); margin-bottom: 32px; max-width: 560px; margin-left: auto; margin-right: auto; line-height: 1.7; }
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--amber);
+  color: var(--charcoal);
+  padding: 18px 42px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-cta:hover { background: #e0b85c; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,168,75,0.35); color: var(--charcoal); }
+.cta-sub { margin-top: 16px; font-size: 0.85rem; color: rgba(255,255,255,0.55); }
+
+/* ========== FOOTER ========== */
+.footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 48px 0 32px; font-size: 0.85rem; }
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 24px; }
+.footer-brand-name { color: var(--white); font-weight: 700; font-size: 1rem; margin-bottom: 10px; }
+.footer-about { color: rgba(255,255,255,0.45); line-height: 1.7; font-size: 0.85rem; max-width: 340px; }
+.footer-col h4 { color: rgba(255,255,255,0.7); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+.footer-col a { display: block; color: rgba(255,255,255,0.45); margin-bottom: 8px; font-size: 0.85rem; transition: color 0.2s; }
+.footer-col a:hover { color: var(--white); }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 0.8rem; color: rgba(255,255,255,0.3); }
+.footer-disclosure {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.25);
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* ========== MOBILE STICKY CTA ========== */
+.mobile-cta {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--charcoal);
+  padding: 12px 20px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+}
+.mobile-cta a {
+  display: block;
+  background: var(--amber);
+  color: var(--charcoal);
+  text-align: center;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 960px) {
+  .hero .container { grid-template-columns: 1fr; gap: 40px; }
+  .hero h1 { font-size: 2.3rem; }
+  .hero-form { max-width: 520px; }
+  .care-grid { grid-template-columns: 1fr; }
+  .tips-grid { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; gap: 20px; }
+  .resources-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 28px; }
+  .nav a:not(.btn-nav) { display: none; }
+  .menu-toggle { display: block; }
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 48px 0 60px; }
+  .hero h1 { font-size: 1.9rem; }
+  .hero-trust { gap: 16px; }
+  .hero-form { padding: 24px 20px; }
+  .form-row { grid-template-columns: 1fr; }
+  .care-grid { grid-template-columns: 1fr; }
+  .section-title { font-size: 1.8rem; }
+  .cta-section h2 { font-size: 1.8rem; }
+  .hero-btns { flex-direction: column; }
+  .btn-hero { width: 100%; justify-content: center; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .mobile-cta { display: block; }
+  body { padding-bottom: 68px; }
+  .lead-section-inner { padding: 28px 20px; }
+  .checklist-card { padding: 24px 20px; }
+  .cost-table { font-size: 0.82rem; }
+  .cost-table th, .cost-table td { padding: 12px 14px; }
+  .checkbox-group label { padding: 6px 10px; font-size: 0.82rem; }
+  .community-tag { padding: 6px 12px; font-size: 0.82rem; }
+}
+
+@media (max-width: 380px) {
+  .hero h1 { font-size: 1.6rem; }
+  .container { padding: 0 16px; }
+}
+
+/* ========== SKIP LINK ========== */
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  background: var(--forest);
+  color: var(--white);
+  padding: 8px 16px;
+  z-index: 1000;
+  font-size: 0.85rem;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 0; }
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <div class="logo" aria-label="Bucks County Care at Home">
+      <div class="logo-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      Bucks County <span class="brand-accent">Care at Home</span>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#care-types">Services</a>
+      <a href="#cost-guide">Cost Guide</a>
+      <a href="#local-tips">Local Resources</a>
+      <a href="#lead-form" class="btn-nav">Find Local Care</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="main-content">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Your Neighbors in Home Care
+      </div>
+      <h1>Trusted Home Care in <em>Bucks County</em></h1>
+      <p class="hero-sub">We connect Bucks County families with vetted, local home care agencies who know our community. From Doylestown to Levittown, find the right care close to home.</p>
+
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Free
+        </div>
+        <div class="hero-trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Local Agencies Only
+        </div>
+        <div class="hero-trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Bucks County Families Served Since 2024
+        </div>
+      </div>
+
+      <div class="hero-btns">
+        <a href="#lead-form" class="btn-hero btn-hero-primary">
+          Find Local Care
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn-hero btn-hero-secondary">
+          See How It Works
+        </a>
+      </div>
+    </div>
+
+    <!-- HERO QUICK FORM -->
+    <div class="hero-form" id="hero-quick-form">
+      <h2>Find Your Local Care Match</h2>
+      <p class="form-sub">Takes 2 minutes. Free, no commitment.</p>
+
+      <form class="lead-form" id="heroLeadForm" novalidate>
+        <div class="fg">
+          <label for="hf-who">Who needs care?</label>
+          <select id="hf-who" name="whoNeedsCare" required>
+            <option value="" disabled selected>Select...</option>
+            <option value="myself">Myself</option>
+            <option value="parent">My parent</option>
+            <option value="spouse">My spouse</option>
+            <option value="other">Other family member</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="hf-care">Type of care needed</label>
+          <select id="hf-care" name="careType" required>
+            <option value="" disabled selected>Select care type...</option>
+            <option value="skilled-nursing">Skilled Nursing</option>
+            <option value="personal-care">Personal Care</option>
+            <option value="companion-care">Companion Care</option>
+            <option value="therapy">Physical / Occupational Therapy</option>
+            <option value="dementia">Alzheimer's / Dementia Care</option>
+            <option value="post-surgery">Post-Surgical Recovery</option>
+            <option value="not-sure">Not Sure Yet</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="hf-zip">Bucks County ZIP Code</label>
+          <input type="text" id="hf-zip" name="zipCode" placeholder="e.g. 18901, 19047" required maxlength="10" inputmode="numeric" autocomplete="postal-code">
+          <span class="field-error" id="hf-zip-error">Please enter a valid Bucks County zip code.</span>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="hf-name">Your Name</label>
+            <input type="text" id="hf-name" name="fullName" placeholder="Full name" required autocomplete="name">
+            <span class="field-error" id="hf-name-error">Please enter your name.</span>
+          </div>
+          <div class="fg">
+            <label for="hf-phone">Phone</label>
+            <input type="tel" id="hf-phone" name="phone" placeholder="(215) 555-1234" required autocomplete="tel" inputmode="tel">
+            <span class="field-error" id="hf-phone-error">Enter a valid phone number.</span>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="hf-email">Email</label>
+          <input type="email" id="hf-email" name="email" placeholder="you@email.com" autocomplete="email">
+        </div>
+
+        <p id="hero-form-network-error" class="field-error" style="margin-bottom:4px;font-size:0.85rem;">Something went wrong. Please try again.</p>
+
+        <button type="submit" class="form-submit" id="heroSubmitBtn">Find My Local Matches &rarr;</button>
+
+        <p class="form-privacy">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:-1px;margin-right:3px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          We never share your information without your consent.
+        </p>
+      </form>
+
+      <div class="form-success" id="heroFormSuccess">
+        <div class="success-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3>We've Received Your Request!</h3>
+        <p>A local care coordinator will reach out within 24 hours with personalized agency matches in Bucks County.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVING YOUR COMMUNITY -->
+<section class="community" id="community">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Serving Your Community</div>
+      <h2 class="section-title">We Know Bucks County</h2>
+      <p class="section-desc">Our network of local care agencies covers every corner of Bucks County. Find trusted home care right in your neighborhood.</p>
+    </div>
+
+    <div class="community-map">
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Doylestown
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Newtown
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Yardley
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Langhorne
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Warminster
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Bristol
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Levittown
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Bensalem
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Quakertown
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Perkasie
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Morrisville
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        New Hope
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Warrington
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Chalfont
+      </span>
+      <span class="community-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        Solebury
+      </span>
+    </div>
+
+    <p class="community-tagline">"From New Hope to Levittown, we know Bucks County home care."</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works" id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Three Simple Steps to Local Care</h2>
+      <p class="section-desc">Getting matched with a Bucks County agency is free and takes just a few minutes.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Tell Us About Your Needs</h3>
+        <p>Share the type of care needed, your Bucks County location, and your preferred schedule. The more we know, the better the match.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>We Match You Locally</h3>
+        <p>Our team connects you with vetted, licensed agencies right here in Bucks County who specialize in the care you need.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Choose Your Best Fit</h3>
+        <p>Review your matched local agencies, ask questions, and choose the one that feels right. Free consultation included.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARE TYPES / SERVICES -->
+<section class="care-types" id="care-types">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Bucks County Home Care Services</div>
+      <h2 class="section-title">Local Agencies Offering the Care You Need</h2>
+      <p class="section-desc">Bucks County agencies provide a full range of home care services. Here's what's available in your area.</p>
+    </div>
+
+    <div class="care-grid">
+      <!-- Skilled Home Health -->
+      <div class="care-card">
+        <div class="care-card-header">
+          <div class="care-card-icon" style="background: #e8f2ec;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2D5F3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Skilled Home Health Care</h3>
+        </div>
+        <div class="care-card-body">
+          <ul>
+            <li>Skilled nursing: wound care, IV therapy, medication management</li>
+            <li>Physical therapy, occupational therapy, speech therapy</li>
+            <li>Medical social work and care coordination</li>
+            <li>Typically covered by Medicare, Medicaid, or insurance</li>
+          </ul>
+          <div class="cost-badge">$155 &ndash; $260/visit (often $0 with Medicare)</div>
+        </div>
+      </div>
+
+      <!-- Personal Care -->
+      <div class="care-card">
+        <div class="care-card-header">
+          <div class="care-card-icon" style="background: #faf3e0;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <h3>Personal Care Assistance</h3>
+        </div>
+        <div class="care-card-body">
+          <ul>
+            <li>Bathing, dressing, and grooming assistance</li>
+            <li>Meal preparation and light housekeeping</li>
+            <li>Medication reminders and health monitoring</li>
+            <li>Transportation to local appointments</li>
+          </ul>
+          <div class="cost-badge">$26 &ndash; $32/hr in Bucks County</div>
+        </div>
+      </div>
+
+      <!-- Companion Care -->
+      <div class="care-card">
+        <div class="care-card-header">
+          <div class="care-card-icon" style="background: #e8edf5;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4a6fa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Companion Care</h3>
+        </div>
+        <div class="care-card-body">
+          <ul>
+            <li>Friendly companionship and conversation</li>
+            <li>Errands, shopping, and social outings</li>
+            <li>Supervision and safety monitoring</li>
+            <li>Respite care for family caregivers</li>
+          </ul>
+          <div class="cost-badge">$24 &ndash; $30/hr in Bucks County</div>
+        </div>
+      </div>
+
+      <!-- Specialized Care -->
+      <div class="care-card">
+        <div class="care-card-header">
+          <div class="care-card-icon" style="background: #f5e8e8;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a04545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
+          </div>
+          <h3>Specialized Care</h3>
+        </div>
+        <div class="care-card-body">
+          <ul>
+            <li>Alzheimer's and dementia care programs</li>
+            <li>Post-surgical recovery and rehabilitation</li>
+            <li>Chronic disease management (COPD, CHF, diabetes)</li>
+            <li>Palliative and hospice care coordination</li>
+          </ul>
+          <div class="cost-badge">$30 &ndash; $45/hr for specialized caregivers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COST GUIDE -->
+<section class="cost-guide" id="cost-guide">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Bucks County Cost Guide</div>
+      <h2 class="section-title">Home Care Costs in Bucks County</h2>
+      <p class="section-desc">Understanding local costs helps you plan. Here's what to expect for home care in Bucks County.</p>
+    </div>
+
+    <div class="cost-table-wrap">
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th>Service Type</th>
+            <th>Bucks County Rate</th>
+            <th>Monthly (40hr/wk)</th>
+            <th>Typical Coverage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Home Health Aide</td>
+            <td>$28 &ndash; $34/hr</td>
+            <td>$4,500 &ndash; $5,400</td>
+            <td>Medicare / Medicaid (if qualifying)</td>
+          </tr>
+          <tr>
+            <td>Personal Care Aide</td>
+            <td>$26 &ndash; $32/hr</td>
+            <td>$4,200 &ndash; $5,100</td>
+            <td>Medicaid waiver, private pay</td>
+          </tr>
+          <tr>
+            <td>Skilled Nursing</td>
+            <td>$155 &ndash; $260/visit</td>
+            <td>Varies</td>
+            <td>Medicare, most insurance</td>
+          </tr>
+          <tr>
+            <td>Live-in Care</td>
+            <td>$275 &ndash; $375/day</td>
+            <td>$8,250 &ndash; $11,250</td>
+            <td>Mostly private pay</td>
+          </tr>
+          <tr>
+            <td>Companion Care</td>
+            <td>$24 &ndash; $30/hr</td>
+            <td>$3,800 &ndash; $4,800</td>
+            <td>Private pay, some Medicaid waivers</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cost-note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b8922e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div><strong>Note:</strong> Bucks County costs are slightly above the PA state average due to proximity to Philadelphia. Rates can vary by township and agency. We can help you understand costs specific to your location and insurance situation.</div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL TIPS -->
+<section class="tips" id="local-tips">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Local Resources</div>
+      <h2 class="section-title">Bucks County Care Tips &amp; Resources</h2>
+      <p class="section-desc">Helpful local contacts and tips for navigating home care in Bucks County.</p>
+    </div>
+
+    <div class="tips-grid">
+      <div class="tips-col">
+        <h3>
+          <span class="tip-icon" style="background:#e8f2ec;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2D5F3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </span>
+          Key Local Contacts
+        </h3>
+        <ol>
+          <li><strong>Bucks County Area Agency on Aging</strong> &mdash; (215) 348-0510 for senior services and care options</li>
+          <li><strong>Bucks County Assistance Office</strong> &mdash; Local Medicaid enrollment and financial assistance programs</li>
+          <li><strong>Senior Community Centers</strong> &mdash; Active centers in Doylestown, Warminster, and Bristol</li>
+          <li><strong>PA 211</strong> &mdash; Dial 2-1-1 for local health and human service referrals</li>
+        </ol>
+      </div>
+
+      <div class="tips-col">
+        <h3>
+          <span class="tip-icon" style="background:#faf3e0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </span>
+          Local Hospital Discharge Planning
+        </h3>
+        <ol>
+          <li><strong>Doylestown Health</strong> &mdash; Discharge planning team can arrange home care before you leave</li>
+          <li><strong>St. Mary Medical Center</strong> &mdash; Social workers coordinate home health referrals</li>
+          <li><strong>Lower Bucks Hospital</strong> &mdash; Ask your nurse about home care options at discharge</li>
+          <li><strong>Ask early</strong> &mdash; Request discharge planning as soon as admission, not the day you leave</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="checklist" id="checklist">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Be Prepared</div>
+      <h2 class="section-title">Questions to Ask a Bucks County Care Agency</h2>
+      <p class="section-desc">Keep this checklist handy when interviewing agencies. Good agencies welcome these questions.</p>
+    </div>
+
+    <div class="checklist-card">
+      <ul>
+        <li>Are you licensed by the PA Department of Health?</li>
+        <li>Are caregivers bonded, insured, and background-checked?</li>
+        <li>Do you serve my specific township or borough in Bucks County?</li>
+        <li>How do you handle emergencies or schedule changes?</li>
+        <li>Can I meet my caregiver before services begin?</li>
+        <li>What is your process for creating a care plan?</li>
+        <li>Do you accept my insurance or Medicaid waiver?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FULL LEAD FORM -->
+<section class="lead-section" id="lead-form">
+  <div class="container">
+    <div class="lead-section-inner">
+      <h2>Get Matched With Local Bucks County Agencies</h2>
+      <p class="form-sub">Tell us about your needs and we'll connect you with trusted, vetted home care agencies in your community.</p>
+
+      <form class="lead-form" id="mainLeadForm" novalidate>
+
+        <div class="form-section-label">Who Needs Care?</div>
+        <div class="radio-group">
+          <label><input type="radio" name="whoNeedsCare" value="myself"><span>Myself</span></label>
+          <label><input type="radio" name="whoNeedsCare" value="parent"><span>My Parent</span></label>
+          <label><input type="radio" name="whoNeedsCare" value="spouse"><span>My Spouse</span></label>
+          <label><input type="radio" name="whoNeedsCare" value="other"><span>Other Family Member</span></label>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-section-label">What Type of Care? (select all that apply)</div>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="careTypes" value="skilled-nursing"><span>Skilled Nursing</span></label>
+          <label><input type="checkbox" name="careTypes" value="personal-care"><span>Personal Care</span></label>
+          <label><input type="checkbox" name="careTypes" value="companion-care"><span>Companion Care</span></label>
+          <label><input type="checkbox" name="careTypes" value="therapy"><span>Therapy (PT/OT/Speech)</span></label>
+          <label><input type="checkbox" name="careTypes" value="dementia"><span>Alzheimer's / Dementia</span></label>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-section-label">Location &amp; Timing</div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="mf-zip">Bucks County ZIP Code *</label>
+            <input type="text" id="mf-zip" name="zipCode" placeholder="e.g. 18901, 19047, 19020" required autocomplete="postal-code">
+            <span class="field-error" id="mf-zip-error">Please enter your Bucks County location.</span>
+          </div>
+          <div class="fg">
+            <label for="mf-when">When do you need care?</label>
+            <select id="mf-when" name="urgency">
+              <option value="" disabled selected>Select...</option>
+              <option value="asap">ASAP</option>
+              <option value="within-week">Within a week</option>
+              <option value="within-month">Within a month</option>
+              <option value="researching">Just researching</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-section-label">Your Contact Information</div>
+        <div class="fg">
+          <label for="mf-name">Full Name *</label>
+          <input type="text" id="mf-name" name="fullName" placeholder="Your full name" required autocomplete="name">
+          <span class="field-error" id="mf-name-error">Please enter your name.</span>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="mf-phone">Phone *</label>
+            <input type="tel" id="mf-phone" name="phone" placeholder="(215) 555-1234" required autocomplete="tel" inputmode="tel">
+            <span class="field-error" id="mf-phone-error">Enter a valid phone number.</span>
+          </div>
+          <div class="fg">
+            <label for="mf-email">Email</label>
+            <input type="email" id="mf-email" name="email" placeholder="you@email.com" autocomplete="email">
+            <span class="field-error" id="mf-email-error">Enter a valid email.</span>
+          </div>
+        </div>
+
+        <p id="main-form-network-error" class="field-error" style="margin-bottom:4px;font-size:0.85rem;">Something went wrong. Please try again.</p>
+
+        <button type="submit" class="form-submit" id="mainSubmitBtn">Find My Local Matches &rarr;</button>
+
+        <p class="form-privacy">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:-1px;margin-right:3px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          We never share your information without your consent. View our <a href="/privacy">Privacy Policy</a>.
+        </p>
+      </form>
+
+      <div class="form-success" id="mainFormSuccess">
+        <div class="success-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3>Thank You! We've Received Your Request.</h3>
+        <p>A local care coordinator will review your needs and reach out within 24 hours with personalized agency recommendations in Bucks County.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL RESOURCES -->
+<section class="resources" id="resources">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Helpful Links</div>
+      <h2 class="section-title">Bucks County Care Resources</h2>
+      <p class="section-desc">Official local resources to help you research and make informed decisions.</p>
+    </div>
+
+    <div class="resources-grid">
+      <a href="https://www.buckscounty.gov/149/Area-Agency-on-Aging" target="_blank" rel="noopener noreferrer" class="resource-card">
+        <div class="resource-icon" style="background: #e8f2ec;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2D5F3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <div>
+          <h4>Bucks County Area Agency on Aging</h4>
+          <p>(215) 348-0510 &mdash; Senior services, care options, waiver programs</p>
+        </div>
+      </a>
+      <a href="https://www.health.pa.gov" target="_blank" rel="noopener noreferrer" class="resource-card">
+        <div class="resource-icon" style="background: #faf3e0;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div>
+          <h4>PA Department of Health</h4>
+          <p>health.pa.gov &mdash; Licensing, regulations, provider lookups</p>
+        </div>
+      </a>
+      <a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener noreferrer" class="resource-card">
+        <div class="resource-icon" style="background: #dcfce7;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div>
+          <h4>Medicare Care Compare</h4>
+          <p>medicare.gov &mdash; Compare home health agencies and quality ratings</p>
+        </div>
+      </a>
+      <a href="https://www.aging.pa.gov" target="_blank" rel="noopener noreferrer" class="resource-card">
+        <div class="resource-icon" style="background: #e8edf5;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4a6fa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 10-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        </div>
+        <div>
+          <h4>PA Department of Aging</h4>
+          <p>aging.pa.gov &mdash; Aging services, waivers, caregiver support</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Ready to Find Local Care in Bucks County?</h2>
+    <p>Matching is free, takes just 2 minutes, and comes with zero obligation. Let us connect you with trusted home care right in your community.</p>
+    <a href="#lead-form" class="btn-cta">
+      Find Local Care
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <div class="cta-sub">Free &bull; Local Agencies Only &bull; Bucks County's Trusted Care Connection</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">Bucks County Care at Home</div>
+        <p class="footer-about">Bucks County Care at Home is a free local matching service that connects Bucks County families with trusted, vetted home care agencies. We know your community and we're here to help you find the right care close to home.</p>
+        <p style="margin-top:12px;"><a href="mailto:info@buckscountycareathome.com" style="color: rgba(255,255,255,0.6);">info@buckscountycareathome.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#care-types">Services</a>
+        <a href="#cost-guide">Cost Guide</a>
+        <a href="#local-tips">Local Resources</a>
+        <a href="#lead-form">Get Matched</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Bucks County Care at Home. All rights reserved.</span>
+      <span>Serving all of Bucks County, Pennsylvania</span>
+    </div>
+    <div class="footer-disclosure">
+      Bucks County Care at Home is a free local matching service. We are compensated by partner agencies. This does not affect your cost or the quality of recommendations you receive.
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div class="mobile-cta">
+  <a href="#lead-form">Find Local Care &rarr;</a>
+</div>
+
+<!-- FORM LOGIC -->
+<script>
+(function() {
+  'use strict';
+
+  var FORM_ENDPOINT = 'https://formspree.io/f/PLACEHOLDER';
+
+  function showError(id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.add('visible');
+    var inputId = id.replace('-error', '');
+    var input = document.getElementById(inputId);
+    if (input) input.classList.add('invalid');
+  }
+
+  function clearErrors(form) {
+    form.querySelectorAll('.field-error').forEach(function(e) { e.classList.remove('visible'); });
+    form.querySelectorAll('.invalid').forEach(function(e) { e.classList.remove('invalid'); });
+  }
+
+  function isValidPhone(val) {
+    return /^\(?[0-9]{3}\)?[-.\s]?[0-9]{3}[-.\s]?[0-9]{4}$/.test(val.replace(/\s/g, ''));
+  }
+
+  function isValidEmail(val) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+  }
+
+  function submitForm(formData, submitBtn, networkErrId, successId, formEl) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting...';
+
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData)
+    })
+    .then(function(r) {
+      if (!r.ok) throw new Error('Network error');
+      formEl.style.display = 'none';
+      document.getElementById(successId).classList.add('visible');
+    })
+    .catch(function() {
+      document.getElementById(networkErrId).classList.add('visible');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Find My Local Matches \u2192';
+    });
+  }
+
+  // Hero form
+  var heroForm = document.getElementById('heroLeadForm');
+  var heroBtn = document.getElementById('heroSubmitBtn');
+
+  heroForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    clearErrors(heroForm);
+    var valid = true;
+
+    var name = document.getElementById('hf-name');
+    var phone = document.getElementById('hf-phone');
+    var zip = document.getElementById('hf-zip');
+    var email = document.getElementById('hf-email');
+
+    if (!name.value.trim()) { showError('hf-name-error'); valid = false; }
+    if (!isValidPhone(phone.value)) { showError('hf-phone-error'); valid = false; }
+    if (!zip.value.trim() || zip.value.trim().length < 3) { showError('hf-zip-error'); valid = false; }
+    if (email.value && !isValidEmail(email.value)) { /* skip */ }
+
+    if (!valid) return;
+
+    var data = {
+      whoNeedsCare: document.getElementById('hf-who').value,
+      careType: document.getElementById('hf-care').value,
+      zipCode: zip.value.trim(),
+      fullName: name.value.trim(),
+      phone: phone.value.trim(),
+      email: email.value.trim(),
+      source: 'buckscountycareathome.com',
+      formLocation: 'hero',
+      timestamp: new Date().toISOString()
+    };
+
+    submitForm(data, heroBtn, 'hero-form-network-error', 'heroFormSuccess', heroForm);
+  });
+
+  // Main form
+  var mainForm = document.getElementById('mainLeadForm');
+  var mainBtn = document.getElementById('mainSubmitBtn');
+
+  mainForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    clearErrors(mainForm);
+    var valid = true;
+
+    var name = document.getElementById('mf-name');
+    var phone = document.getElementById('mf-phone');
+    var zip = document.getElementById('mf-zip');
+    var email = document.getElementById('mf-email');
+
+    if (!name.value.trim()) { showError('mf-name-error'); valid = false; }
+    if (!isValidPhone(phone.value)) { showError('mf-phone-error'); valid = false; }
+    if (!zip.value.trim() || zip.value.trim().length < 3) { showError('mf-zip-error'); valid = false; }
+    if (email.value && !isValidEmail(email.value)) { showError('mf-email-error'); valid = false; }
+
+    if (!valid) return;
+
+    // Collect radio
+    var whoRadio = mainForm.querySelector('input[name="whoNeedsCare"]:checked');
+    var whoVal = whoRadio ? whoRadio.value : '';
+
+    // Collect checkboxes
+    var careChecks = [];
+    mainForm.querySelectorAll('input[name="careTypes"]:checked').forEach(function(cb) {
+      careChecks.push(cb.value);
+    });
+
+    var data = {
+      whoNeedsCare: whoVal,
+      careTypes: careChecks.join(', '),
+      zipCode: zip.value.trim(),
+      urgency: document.getElementById('mf-when').value || '',
+      fullName: name.value.trim(),
+      phone: phone.value.trim(),
+      email: email.value.trim(),
+      source: 'buckscountycareathome.com',
+      formLocation: 'main',
+      timestamp: new Date().toISOString()
+    };
+
+    submitForm(data, mainBtn, 'main-form-network-error', 'mainFormSuccess', mainForm);
+  });
+
+})();
+</script>
+
+</body>
+</html>
